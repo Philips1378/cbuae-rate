@@ -3,8 +3,8 @@
   "base": "AED",
   "currency": "EUR",
   "quote": "AED per 1 EUR",
-  "rate": 3.9797,
-  "rateRaw": 3.979736,
+  "rate": 3.9914,
+  "rateRaw": 3.991414,
   "source": "https://www.centralbank.ae/en/forex-eibor/exchange-rates/",
-  "fetchedAt": "2026-12-04T22:04:58.424Z"
+  "fetchedAt": "2026-12-08T03:40:52.282Z"
 }
